@@ -1,0 +1,4 @@
+/mes-visites
+  Set-Cookie: slp_notrack=1; Path=/; Max-Age=34560000; Secure; SameSite=Lax
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
